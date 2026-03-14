@@ -1,5 +1,5 @@
 const clientId = "1hh1r59gnxznlqmvk1yh0s2x774k3n";
-const redirectUri = "http://localhost"; // Lo configuras en Twitch
+const redirectUri = "https://izanloopez04.github.io/SorteosJesskiu/"; // Lo configuras en Twitch
 
 const loginBtn = document.getElementById("login-btn");
 const dashboard = document.getElementById("dashboard");
